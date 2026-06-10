@@ -1,0 +1,35 @@
+# --- Secrets ---
+.env
+
+# --- Dataset (too large / not redistributable) ---
+data/raw/
+*.csv
+
+# --- Generated outputs ---
+output/
+evaluation/results.json
+evaluation/pr_curve.png
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# --- macOS ---
+.DS_Store
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.iml
+
+# --- Misc ---
+*.docx
+*.pdf
